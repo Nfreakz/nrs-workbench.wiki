@@ -20,8 +20,8 @@ Sort by name, state, GitHub target or RAM. Manual order lets you move a selected
 
 Select a runner before using **Start**, **Stop** or **Restart**. Stopping a BUSY runner can interrupt its job; the application can ask for confirmation. The tray menu also provides quick actions.
 
-When the [automatic queue](Automatic-Runner-Queue) is enabled, manual start/stop/restart controls are disabled so actions cannot bypass its limit.
+Manual runner starts remain available while [Smart Queue](Automatic-Runner-Queue) is active. A runner you stop manually is not restarted by the queue. Check the queue dashboard to see which runners are active, queued or manually stopped.
 
 The selected-runner panel includes its folder, mode, host, process information and GitHub link where available. **Open folder** opens the installation; **Diag** opens its local `_diag` folder. Review logs before sharing because they may contain paths.
 
-**En español:** Busca, ordena y supervisa runners desde el panel. Detener un runner BUSY puede interrumpir su trabajo. La cola automática desactiva los controles manuales mientras está activa.
+**En español:** Busca, ordena y supervisa runners desde el panel. Detener un runner BUSY puede interrumpir su trabajo. Puedes iniciar runners manualmente con Smart Queue activa; los que detengas manualmente permanecen detenidos.
