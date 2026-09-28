@@ -1,8 +1,8 @@
 # NRS Workbench
 
-NRS Workbench is a Windows desktop control center for local GitHub Actions self-hosted runners and Git repositories. The interface is available in Spanish and English.
+NRS Workbench is a Windows desktop application for local GitHub Actions self-hosted runners and Git repositories. The interface is available in Spanish, English and Catalan.
 
-**Current published release:** [v0.18.0 Public Preview](https://github.com/Nfreakz/nrs-workbench/releases/tag/v0.18.0). The `main` branch may include changes that are not yet part of a published release.
+**Current published release:** [v0.18.3 Public Preview](https://github.com/Nfreakz/nrs-workbench/releases/tag/v0.18.3). v0.18.4 is a release candidate on `main`; its changes are not in the published ZIP.
 
 ## What you can do
 
