@@ -29,7 +29,7 @@ Controlling a runner installed as a Windows service can require administrator ri
 
 ## Choose the interface language
 
-Open **Settings**, choose Spanish or English, and save. Restart the application for the interface language to change.
+Open **Settings**, choose Spanish, English or Catalan, and save. Restart the application for the interface language to change.
 
 ## Next
 
