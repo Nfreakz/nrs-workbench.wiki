@@ -1,8 +1,14 @@
 # NRS Workbench
 
+<p align="center"><img src="https://raw.githubusercontent.com/Nfreakz/nrs-workbench/main/src/NRS.Workbench.App/Assets/NRSWorkbench.png" alt="NRS Workbench icon" width="96"></p>
+
+![NRS Workbench project preview with fictional runner data](https://raw.githubusercontent.com/Nfreakz/nrs-workbench/main/docs/images/nrs-workbench-project-preview-v0.18.4.png)
+
+The project preview uses fictional runner, repository, path and log data.
+
 NRS Workbench is a Windows desktop application for local GitHub Actions self-hosted runners and Git repositories. The interface is available in Spanish, English and Catalan.
 
-**Current published release:** [v0.18.3 Public Preview](https://github.com/Nfreakz/nrs-workbench/releases/tag/v0.18.3). v0.18.4 is a release candidate on `main`; its changes are not in the published ZIP.
+**Current published release:** [v0.18.3 Public Preview](https://github.com/Nfreakz/nrs-workbench/releases/tag/v0.18.3). `v0.18.4` is tagged, but its GitHub Release and ZIP are not published. The tagged source is separate from the latest downloadable build.
 
 ## What you can do
 
