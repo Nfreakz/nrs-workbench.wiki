@@ -2,7 +2,7 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/Nfreakz/nrs-workbench/main/src/NRS.Workbench.App/Assets/NRSWorkbench.png" alt="NRS Workbench icon" width="96"></p>
 
-![NRS Workbench project preview with fictional runner data](https://raw.githubusercontent.com/Nfreakz/nrs-workbench/main/docs/images/nrs-workbench-project-preview-v0.18.4.png)
+<p align="center"><a href="https://raw.githubusercontent.com/Nfreakz/nrs-workbench/main/docs/images/nrs-workbench-project-preview-v0.18.4.png"><img src="https://raw.githubusercontent.com/Nfreakz/nrs-workbench/main/docs/images/nrs-workbench-project-preview-v0.18.4.png" alt="NRS Workbench project preview with fictional runner data" width="720"></a></p>
 
 The project preview uses fictional runner, repository, path and log data.
 
