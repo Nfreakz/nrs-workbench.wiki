@@ -6,7 +6,7 @@ The Settings window includes runner roots and discovery pattern, dashboard refre
 
 The interface language is Spanish, English or Catalan. Restart the application after saving a language change. Settings and application logs are stored under `%LOCALAPPDATA%\NRSWorkbench`.
 
-The v0.18.4 release candidate on `main` adds an optional Buy Me a Coffee link in Settings. It opens an external website only after a click and does not send application diagnostics. This control is not in the published v0.18.3 ZIP.
+v0.18.4 includes an optional Buy Me a Coffee link in Settings. It opens an external website only after a click and does not send application diagnostics.
 
 ## Export and import
 
