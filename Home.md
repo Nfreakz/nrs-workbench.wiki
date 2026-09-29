@@ -8,7 +8,7 @@ The project preview uses fictional runner, repository, path and log data.
 
 NRS Workbench is a Windows desktop application for local GitHub Actions self-hosted runners and Git repositories. The interface is available in Spanish, English and Catalan.
 
-**Current published release:** [v0.18.3 Public Preview](https://github.com/Nfreakz/nrs-workbench/releases/tag/v0.18.3). `v0.18.4` is tagged, but its GitHub Release and ZIP are not published. The tagged source is separate from the latest downloadable build.
+**Current published release:** [v0.18.4 Public Preview](https://github.com/Nfreakz/nrs-workbench/releases/tag/v0.18.4). [Download the Windows x64 ZIP](https://github.com/Nfreakz/nrs-workbench/releases/download/v0.18.4/NRSWorkbench-v0.18.4-win-x64.zip).
 
 ## What you can do
 
