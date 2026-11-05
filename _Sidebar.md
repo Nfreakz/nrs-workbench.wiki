@@ -12,3 +12,7 @@
 - [Privacy and Licensing](Privacy-and-Licensing)
 
 [Releases](https://github.com/Nfreakz/nrs-workbench/releases) · [Issues](https://github.com/Nfreakz/nrs-workbench/issues)
+
+<!-- neors-v0187-pages -->
+* [Portable Workspace v0.18.7](Portable-Workspace-v0.18.7)
+* [Maintenance Center v0.18.6](Maintenance-Center-v0.18.6)

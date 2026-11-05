@@ -1,5 +1,18 @@
 # NRS Workbench
 
+<!-- neors-v0187-release-start -->
+## Latest Public Preview: NRS Workbench v0.18.7
+
+**[Release notes](https://github.com/Nfreakz/nrs-workbench/releases/tag/v0.18.7) | [Windows x64 ZIP](https://github.com/Nfreakz/nrs-workbench/releases/download/v0.18.7/NRSWorkbench-v0.18.7-win-x64.zip)**
+
+v0.18.7 adds Portable Workspace: an adjacent Data directory, removable-drive-relative paths and optional preparation of stopped interactive GitHub.com runners. It also includes the v0.18.6 Maintenance Center, Runner Doctor, Smart Queue and Feedback & Diagnostics.
+
+**Public Preview safety:** runner re-registration across two physical PCs has not been independently validated. Use only disposable stopped interactive runners for initial tests. Service-installed runners and automatic migration on drive insertion are not supported.
+
+Documentation: [Portable Workspace v0.18.7](Portable-Workspace-v0.18.7) | [Maintenance Center v0.18.6](Maintenance-Center-v0.18.6) | [Repository](https://github.com/Nfreakz/nrs-workbench).
+<!-- neors-v0187-release-end -->
+
+
 <p align="center"><img src="https://raw.githubusercontent.com/Nfreakz/nrs-workbench/main/src/NRS.Workbench.App/Assets/NRSWorkbench.png" alt="NRS Workbench icon" width="96"></p>
 
 <p align="center"><a href="https://raw.githubusercontent.com/Nfreakz/nrs-workbench/main/docs/images/nrs-workbench-project-preview-v0.18.4.png"><img src="https://raw.githubusercontent.com/Nfreakz/nrs-workbench/main/docs/images/nrs-workbench-project-preview-v0.18.4.png" alt="NRS Workbench project preview with fictional runner data" width="720"></a></p>
